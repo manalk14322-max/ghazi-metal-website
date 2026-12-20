@@ -350,3 +350,20 @@ html[dir="rtl"] .footer-main>div>a:hover{transform:translateX(-3px)}
   .highlight { min-width: 0; }
   .highlight strong { font-size: .68rem; }
 }
+
+
+/* Keep secondary actions readable over the light content panels, including touch hover states. */
+.content-section:not(.dark) .detail-actions .btn-outline:not(.nav-cta) {
+  border-color: #d97700;
+  background: #fff7e9;
+  color: #071731;
+  box-shadow: 0 2px 6px rgba(8,24,48,.1);
+}
+.content-section:not(.dark) .detail-actions .btn-outline:not(.nav-cta):hover,
+.content-section:not(.dark) .detail-actions .btn-outline:not(.nav-cta):focus-visible,
+.content-section:not(.dark) .detail-actions .btn-outline:not(.nav-cta):active {
+  border-color: #bd5e00;
+  background: #ffebcc;
+  color: #071731;
+  box-shadow: 0 4px 10px rgba(8,24,48,.14);
+}
