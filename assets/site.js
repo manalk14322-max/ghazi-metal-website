@@ -48,7 +48,7 @@
     "Watch the supplied metal manufacturing factory clip.":"شاهد مقطع مصنع تصنيع المعادن المرفق.",
     "Non-ferrous metal and aluminium extraction.":"استخلاص المعادن غير الحديدية والألمنيوم.",
     "⌖ Umm Al Quwain, UAE":"⌖ أم القيوين، الإمارات العربية المتحدة",
-    "✉ ghazimetalindustry@gmail.com":"✉ ghazimetalindustry@gmail.com",
+    "✉ info@ghazimetalimdusty.ae":"✉ info@ghazimetalimdusty.ae",
     "© 2026 GHAZI METAL INDUSTRY L.L.C.":"© 2026 غازي للصناعات المعدنية ذ.م.م",
     "29 September 2019":"29 سبتمبر 2019",
     "28 September 2027":"28 سبتمبر 2027",
