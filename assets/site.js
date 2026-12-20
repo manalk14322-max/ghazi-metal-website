@@ -64,20 +64,20 @@
   var currentLanguage='en';
   var originalTitle=document.title;
   var arabicTitles={
-    'About Ghazi Metal Industry | UAE':'عن غازي للصناعات المعدنية | الإمارات',
-    'Aluminium extraction | Ghazi Metal Industry':'استخلاص الألمنيوم | غازي للصناعات المعدنية',
-    'Aluminium smelting | Ghazi Metal Industry':'صهر الألمنيوم | غازي للصناعات المعدنية',
-    'Contact Ghazi Metal Industry | UAE':'تواصل مع غازي للصناعات المعدنية | الإمارات',
-    'GHAZI Metal Industry | Non-Ferrous Metal Operations':'غازي للصناعات المعدنية | عمليات المعادن غير الحديدية',
+    'About Ghazi Metal Industry L.L.C. | UAE':'عن غازي للصناعات المعدنية | الإمارات',
+    'Aluminium Extraction | Ghazi Metal Industry':'استخلاص الألمنيوم | غازي للصناعات المعدنية',
+    'Aluminium Smelting | Ghazi Metal Industry':'صهر الألمنيوم | غازي للصناعات المعدنية',
+    'Contact Ghazi Metal Industry | Umm Al Quwain':'تواصل مع غازي للصناعات المعدنية | الإمارات',
+    'Ghazi Metal Industry L.L.C. | Metal Operations UAE':'غازي للصناعات المعدنية | عمليات المعادن غير الحديدية',
     'Industrial Metal Processing Video | Ghazi Metal Industry':'فيديو معالجة المعادن الصناعية | غازي للصناعات المعدنية',
     'Metal Manufacturing Video | Ghazi Metal Industry':'فيديو تصنيع المعادن | غازي للصناعات المعدنية',
-    'Metal rolling | Ghazi Metal Industry':'درفلة المعادن | غازي للصناعات المعدنية',
-    'Non-ferrous castings | Ghazi Metal Industry':'مسبوكات المعادن غير الحديدية | غازي للصناعات المعدنية',
-    'Non-ferrous metal processing | Ghazi Metal Industry':'معالجة المعادن غير الحديدية | غازي للصناعات المعدنية',
-    'Products & Licensed Activities | Ghazi Metal Industry':'المنتجات والأنشطة المرخصة | غازي للصناعات المعدنية',
-    'Factory & Operations | Ghazi Metal Industry':'المصنع والعمليات | غازي للصناعات المعدنية',
-    'Company Licence | Ghazi Metal Industry':'رخصة الشركة | غازي للصناعات المعدنية',
-    'Metal Services | Ghazi Metal Industry':'خدمات المعادن | غازي للصناعات المعدنية'
+    'Metal Rolling | Ghazi Metal Industry':'درفلة المعادن | غازي للصناعات المعدنية',
+    'Non-Ferrous Castings | Ghazi Metal Industry':'مسبوكات المعادن غير الحديدية | غازي للصناعات المعدنية',
+    'Non-Ferrous Metal Processing | Ghazi Metal Industry':'معالجة المعادن غير الحديدية | غازي للصناعات المعدنية',
+    'Licensed Products and Activities | Ghazi Metal Industry':'المنتجات والأنشطة المرخصة | غازي للصناعات المعدنية',
+    'Factory Videos and Operations | Ghazi Metal Industry':'المصنع والعمليات | غازي للصناعات المعدنية',
+    'Company Licence | Ghazi Metal Industry UAE':'رخصة الشركة | غازي للصناعات المعدنية',
+    'Licensed Metal Activities | Ghazi Metal Industry':'خدمات المعادن | غازي للصناعات المعدنية'
   };
   function applyLanguage(language){
     currentLanguage=language==='ar'?'ar':'en';
