@@ -408,3 +408,9 @@ html[dir="rtl"] .footer-main>div>a:hover{transform:translateX(-3px)}
                 linear-gradient(0deg, rgba(2,11,28,.26), transparent 66%);
   }
 }
+
+
+@media (max-width: 650px) {
+  .footer-main > div:last-child { grid-column: 1 / -1; }
+  .footer-main > div:last-child a[href^="tel:"] { white-space: nowrap; }
+}
