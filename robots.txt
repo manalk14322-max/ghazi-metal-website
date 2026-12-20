@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manalk14322-max.github.io/ghazi-metal-website/sitemap.xml
