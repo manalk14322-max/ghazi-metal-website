@@ -131,6 +131,9 @@ html[dir="rtl"] .links>a:not(.nav-home) .nav-label::after,html[dir="rtl"] .nav-d
 html[dir="rtl"] .nav-cta:hover span,html[dir="rtl"] .btn:hover>span,html[dir="rtl"] .text-link:hover span,html[dir="rtl"] .home-product-card:hover i,html[dir="rtl"] .dropdown-items a:hover b{transform:translateX(-3px)}
 html[dir="rtl"] .dropdown-simple a:hover,html[dir="rtl"] .dropdown-items a:hover{padding-right:.68rem;padding-left:.45rem}
 html[dir="rtl"] .footer-main>div>a:hover{transform:translateX(-3px)}
+
+/* Keep the company facts card at its natural height on stacked service layouts. */
+@media(max-width:900px){.services-layout{align-items:start}.company-facts{min-height:0}}
 @media(max-width:1120px){.links{padding-inline-start:.65rem}}
 @media(max-width:900px){.nav-shell{gap:.5rem}.links{gap:0;padding-inline-start:0}}
 @media(prefers-reduced-motion:reduce){.nav-cta,.links .nav-home,.nav-icon,.btn,.text-link,.service-card,.service-symbol,.home-product-card,.project-card,.activity-tile,.dropdown-simple a,.dropdown-items a,.whatsapp-float{transition:none!important}}
