@@ -131,7 +131,7 @@
     var labels={name:'الاسم',company:'الشركة',phone:'الهاتف',activity:'النشاط',details:'التفاصيل والكمية'};
     var rows=Array.prototype.slice.call(form.querySelectorAll('[name]')).map(function(field){return (currentLanguage==='ar'?(labels[field.name]||field.name):field.name)+': '+field.value.trim();}).filter(function(row){return row.split(': ').slice(1).join(': ').length>0;});
     var message=(currentLanguage==='ar'?'مرحبًا غازي للصناعات المعدنية، أود طلب عرض سعر.':'Hello Ghazi Metal Industry, I would like to request a quotation.')+(rows.length?'\n'+rows.join('\n'):'');
-    send.href='https://wa.me/971506556867?text='+encodeURIComponent(message);
+    send.href='https://wa.me/971588524411?text='+encodeURIComponent(message);
   }
   var languageTrigger=document.querySelector('[data-language-trigger]');
   var languageMenu=document.querySelector('.language-menu');
