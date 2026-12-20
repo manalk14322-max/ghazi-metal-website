@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 448" role="img" aria-labelledby="title desc">
+  <title id="title">Ghazi Metal Industry L.L.C.</title>
+  <desc id="desc">Ghazi Metal Industry L.L.C. in English and Arabic, with orange and silver metal swooshes.</desc>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".48" stop-color="#cbd2df"/>
+      <stop offset="1" stop-color="#8d9bad"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffad36"/>
+      <stop offset="1" stop-color="#f26b16"/>
+    </linearGradient>
+  </defs>
+  <path d="M504 156C724 49 1054 25 1255 63" fill="none" stroke="url(#orange)" stroke-width="17" stroke-linecap="round"/>
+  <path d="M507 172C774 77 1154 37 1378 130" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linecap="round" opacity=".95"/>
+  <path d="M213 300C438 422 794 428 1105 370" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M328 389C570 447 864 432 1098 372" fill="none" stroke="url(#orange)" stroke-width="17" stroke-linecap="round"/>
+  <text x="199" y="257" fill="url(#steel)" font-family="Arial,Segoe UI,sans-serif" font-size="136" font-weight="800" letter-spacing="4">GHAZI</text>
+  <text x="218" y="324" fill="#f5f6fa" font-family="Arial,Segoe UI,sans-serif" font-size="43" font-weight="700" letter-spacing="2.2">METAL INDUSTRY L.L.C</text>
+  <path d="M944 155v204" fill="none" stroke="url(#orange)" stroke-width="8" stroke-linecap="round"/>
+  <text x="1383" y="249" text-anchor="end" fill="url(#orange)" font-family="Noto Sans Arabic,Segoe UI,Arial,sans-serif" font-size="114" font-weight="800" direction="rtl">&#x63A;&#x627;&#x632;&#x64A;</text>
+  <text x="1381" y="324" text-anchor="end" fill="#f5f6fa" font-family="Noto Sans Arabic,Segoe UI,Arial,sans-serif" font-size="43" font-weight="600" direction="rtl">&#x644;&#x635;&#x646;&#x627;&#x639;&#x629; &#x627;&#x644;&#x645;&#x639;&#x627;&#x62F;&#x646; &#x630;.&#x645;.&#x645;</text>
+</svg>
