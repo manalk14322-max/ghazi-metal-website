@@ -133,6 +133,7 @@
     "Import / Export":"\u0627\u0633\u062a\u064a\u0631\u0627\u062f / \u062a\u0635\u062f\u064a\u0631",
     "Import / Export enquiry":"\u0627\u0633\u062a\u0641\u0633\u0627\u0631 \u0627\u0633\u062a\u064a\u0631\u0627\u062f / \u062a\u0635\u062f\u064a\u0631"
   });
+  Object.assign(arabicText,{"Import & Export":"\u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0648\u062a\u0635\u062f\u064a\u0631"});
   var originalText=new WeakMap();
   var originalPlaceholders=new WeakMap();
   var currentLanguage='en';
