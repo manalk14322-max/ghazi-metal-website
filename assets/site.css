@@ -367,3 +367,44 @@ html[dir="rtl"] .footer-main>div>a:hover{transform:translateX(-3px)}
   color: #071731;
   box-shadow: 0 4px 10px rgba(8,24,48,.14);
 }
+
+
+/* Give the supplied factory backgrounds more presence on narrow screens. */
+@media (max-width: 760px) {
+  .hero-backdrop { background-position: 66% center; }
+  .hero-backdrop-sunset { background-position: 70% center; }
+  .hero::before {
+    background: linear-gradient(90deg, rgba(2,12,31,.68) 0%, rgba(2,12,31,.48) 44%, rgba(2,12,31,.22) 100%);
+  }
+  .hero::after {
+    background: linear-gradient(0deg, rgba(2,11,28,.35) 0%, transparent 38%, transparent 82%, rgba(2,11,28,.08) 100%);
+  }
+  .page-hero { background-position: 66% center; }
+  .page-hero::before {
+    background: linear-gradient(90deg, rgba(2,12,31,.68), rgba(2,12,31,.24)),
+                linear-gradient(0deg, rgba(2,11,28,.26), transparent 66%);
+  }
+  .page-hero-with-image::before {
+    background: linear-gradient(90deg, rgba(2,12,31,.72), rgba(2,12,31,.3)),
+                linear-gradient(0deg, rgba(2,11,28,.28), transparent 70%);
+  }
+  .page-hero-image { opacity: .9; }
+}
+@media (max-width: 760px) and (prefers-reduced-motion: reduce) {
+  .hero-backdrop { transition: none; }
+}
+@media (max-width: 760px) {
+  html[dir="rtl"] .hero::before,
+  html[dir="rtl"] .page-hero::before,
+  html[dir="rtl"] .page-hero-with-image::before {
+    background-position: center;
+  }
+  html[dir="rtl"] .hero::before {
+    background: linear-gradient(270deg, rgba(2,12,31,.68) 0%, rgba(2,12,31,.48) 44%, rgba(2,12,31,.22) 100%);
+  }
+  html[dir="rtl"] .page-hero::before,
+  html[dir="rtl"] .page-hero-with-image::before {
+    background: linear-gradient(270deg, rgba(2,12,31,.68), rgba(2,12,31,.24)),
+                linear-gradient(0deg, rgba(2,11,28,.26), transparent 66%);
+  }
+}
