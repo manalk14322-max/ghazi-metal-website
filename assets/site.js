@@ -1,6 +1,14 @@
 (function(){
   var toggles=Array.prototype.slice.call(document.querySelectorAll('[data-dropdown-trigger]'));
   var pageKey=document.body.getAttribute('data-page');
+  if(!document.querySelector('.call-float')){
+    var callLink=document.createElement('a');
+    callLink.className='call-float';
+    callLink.href='tel:+971588524411';
+    callLink.setAttribute('aria-label','Call Ghazi Metal Industry at +971 58 852 4411');
+    callLink.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 3a15 15 0 0 1-7-7l3-2-2-5Z"/></svg><span class="call-label">Call</span>';
+    document.body.appendChild(callLink);
+  }
   if(pageKey){var active=document.querySelector('[data-nav-key="'+pageKey+'"]');if(active){active.classList.add('nav-active');active.setAttribute('aria-current','page');}}
   var heroSlides=Array.prototype.slice.call(document.querySelectorAll('.hero-backdrop'));
   var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
